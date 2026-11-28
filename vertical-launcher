@@ -1,0 +1,23 @@
+Vertical-Launcher/
+│
+├── settings.gradle
+├── build.gradle
+├── gradle.properties
+│
+└── app/
+    ├── build.gradle
+    └── src/
+        └── main/
+            ├── AndroidManifest.xml
+            │
+            ├── java/
+            │   └── com/
+            │       └── vertical/
+            │           └── launcher/
+            │               └── MainActivity.java
+            │
+            └── res/
+                ├── drawable-nodpi/
+                │   └── vertical_logo.png
+                └── values/
+                    └── styles.xml
