@@ -1,0 +1,6 @@
+app/
+ └── src/
+     └── main/
+         └── res/
+             └── drawable-nodpi/
+                 └── vertical_logo.png
